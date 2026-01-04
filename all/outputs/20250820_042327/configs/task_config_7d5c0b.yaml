@@ -1,0 +1,43 @@
+analysis_report: false
+api_key: EMPTY
+api_url: http://127.0.0.1:8000/v1/chat/completions
+chat_template: null
+dataset_args:
+  data_collection:
+    dataset_id: modelscope/EvalScope-Qwen3-Test
+    filters:
+      remove_until: </think>
+dataset_dir: /root/.cache/modelscope/hub/datasets
+dataset_hub: modelscope
+datasets:
+- data_collection
+debug: false
+dry_run: false
+eval_backend: Native
+eval_batch_size: 128
+eval_config: null
+eval_type: service
+generation_config:
+  max_tokens: 30000
+  n: 1
+  temperature: 0.6
+  top_k: 20
+  top_p: 0.95
+ignore_errors: false
+judge_model_args: {}
+judge_strategy: auto
+judge_worker_num: 1
+limit: 200
+mem_cache: false
+model: Qwen3-8B-sft-all
+model_args: {}
+model_id: Qwen3-8B-sft-all
+model_task: text_generation
+outputs: null
+seed: 42
+stage: all
+stream: true
+template_type: null
+timeout: 60000
+use_cache: null
+work_dir: ./outputs/20250820_042327

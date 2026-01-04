@@ -1,0 +1,398 @@
+{
+    "name": "data_collection",
+    "dataset_name": "EvalScope-Qwen3-Test",
+    "dataset_pretty_name": "",
+    "dataset_description": "",
+    "model_name": "Qwen3-8B-sft-all",
+    "score": 0.5484,
+    "metrics": [
+        {
+            "name": "Average",
+            "num": 217,
+            "score": 0.5484,
+            "macro_score": 0.4687,
+            "categories": [
+                {
+                    "name": [
+                        "Qwen3",
+                        "Chinese"
+                    ],
+                    "num": 15,
+                    "score": 0.6667,
+                    "macro_score": 0.6429,
+                    "subsets": [
+                        {
+                            "name": "ceval/art_studies",
+                            "score": 0.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/basic_medicine",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/civil_servant",
+                            "score": 0.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/education_science",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/high_school_biology",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/high_school_history",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/law",
+                            "score": 0.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/marxism",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/middle_school_history",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/physician",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/sports_science",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/tax_accountant",
+                            "score": 0.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "ceval/veterinary_medicine",
+                            "score": 0.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "iquiz/EQ",
+                            "score": 1.0,
+                            "num": 2
+                        }
+                    ]
+                },
+                {
+                    "name": [
+                        "Qwen3",
+                        "Code"
+                    ],
+                    "num": 2,
+                    "score": 0.0,
+                    "macro_score": 0.0,
+                    "subsets": [
+                        {
+                            "name": "live_code_bench/v5_v6",
+                            "score": 0.0,
+                            "num": 2
+                        }
+                    ]
+                },
+                {
+                    "name": [
+                        "Qwen3",
+                        "English"
+                    ],
+                    "num": 194,
+                    "score": 0.5412,
+                    "macro_score": 0.647,
+                    "subsets": [
+                        {
+                            "name": "ifeval/default",
+                            "score": 0.5833,
+                            "num": 24
+                        },
+                        {
+                            "name": "mmlu_pro/biology",
+                            "score": 0.6,
+                            "num": 10
+                        },
+                        {
+                            "name": "mmlu_pro/business",
+                            "score": 0.8,
+                            "num": 5
+                        },
+                        {
+                            "name": "mmlu_pro/chemistry",
+                            "score": 0.5,
+                            "num": 8
+                        },
+                        {
+                            "name": "mmlu_pro/computer science",
+                            "score": 1.0,
+                            "num": 4
+                        },
+                        {
+                            "name": "mmlu_pro/economics",
+                            "score": 0.4286,
+                            "num": 7
+                        },
+                        {
+                            "name": "mmlu_pro/engineering",
+                            "score": 0.3636,
+                            "num": 11
+                        },
+                        {
+                            "name": "mmlu_pro/health",
+                            "score": 0.2727,
+                            "num": 11
+                        },
+                        {
+                            "name": "mmlu_pro/history",
+                            "score": 0.25,
+                            "num": 4
+                        },
+                        {
+                            "name": "mmlu_pro/law",
+                            "score": 0.1818,
+                            "num": 11
+                        },
+                        {
+                            "name": "mmlu_pro/math",
+                            "score": 0.6471,
+                            "num": 17
+                        },
+                        {
+                            "name": "mmlu_pro/other",
+                            "score": 0.125,
+                            "num": 8
+                        },
+                        {
+                            "name": "mmlu_pro/philosophy",
+                            "score": 0.75,
+                            "num": 4
+                        },
+                        {
+                            "name": "mmlu_pro/physics",
+                            "score": 0.6364,
+                            "num": 11
+                        },
+                        {
+                            "name": "mmlu_pro/psychology",
+                            "score": 0.4,
+                            "num": 10
+                        },
+                        {
+                            "name": "mmlu_redux/abstract_algebra",
+                            "score": 0.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/anatomy",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/business_ethics",
+                            "score": 0.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/college_chemistry",
+                            "score": 0.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/college_computer_science",
+                            "score": 1.0,
+                            "num": 2
+                        },
+                        {
+                            "name": "mmlu_redux/college_mathematics",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/conceptual_physics",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/econometrics",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/electrical_engineering",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/elementary_mathematics",
+                            "score": 1.0,
+                            "num": 2
+                        },
+                        {
+                            "name": "mmlu_redux/formal_logic",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/high_school_biology",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/high_school_chemistry",
+                            "score": 0.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/high_school_government_and_politics",
+                            "score": 0.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/high_school_macroeconomics",
+                            "score": 0.5,
+                            "num": 2
+                        },
+                        {
+                            "name": "mmlu_redux/high_school_mathematics",
+                            "score": 0.5,
+                            "num": 2
+                        },
+                        {
+                            "name": "mmlu_redux/high_school_psychology",
+                            "score": 0.5,
+                            "num": 2
+                        },
+                        {
+                            "name": "mmlu_redux/high_school_world_history",
+                            "score": 0.3333,
+                            "num": 3
+                        },
+                        {
+                            "name": "mmlu_redux/human_aging",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/human_sexuality",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/management",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/medical_genetics",
+                            "score": 1.0,
+                            "num": 2
+                        },
+                        {
+                            "name": "mmlu_redux/miscellaneous",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/moral_scenarios",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/nutrition",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/philosophy",
+                            "score": 1.0,
+                            "num": 2
+                        },
+                        {
+                            "name": "mmlu_redux/prehistory",
+                            "score": 0.3333,
+                            "num": 3
+                        },
+                        {
+                            "name": "mmlu_redux/professional_accounting",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/professional_medicine",
+                            "score": 0.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/security_studies",
+                            "score": 1.0,
+                            "num": 2
+                        },
+                        {
+                            "name": "mmlu_redux/sociology",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "mmlu_redux/us_foreign_policy",
+                            "score": 0.5,
+                            "num": 2
+                        },
+                        {
+                            "name": "mmlu_redux/virology",
+                            "score": 0.5,
+                            "num": 2
+                        },
+                        {
+                            "name": "mmlu_redux/world_religions",
+                            "score": 1.0,
+                            "num": 2
+                        }
+                    ]
+                },
+                {
+                    "name": [
+                        "Qwen3",
+                        "Math&Science"
+                    ],
+                    "num": 6,
+                    "score": 0.6667,
+                    "macro_score": 0.7222,
+                    "subsets": [
+                        {
+                            "name": "gpqa/gpqa_diamond",
+                            "score": 0.6667,
+                            "num": 3
+                        },
+                        {
+                            "name": "math_500/Level 3",
+                            "score": 1.0,
+                            "num": 1
+                        },
+                        {
+                            "name": "math_500/Level 5",
+                            "score": 0.5,
+                            "num": 2
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "analysis": "N/A"
+}
